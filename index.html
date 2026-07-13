@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KALIMBA WATCHES — Премиальный интернет-магазин эксклюзивных швейцарских часов. Дорогие материалы, современный дизайн и совершенство деталей.">
+    <meta name="keywords" content="часы, премиальные часы, купить часы, люксовые часы, швейцарские часы, Kalimba Watches">
+    <meta name="author" content="KALIMBA WATCHES">
+    <title>KALIMBA WATCHES | Время определяет величие</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-main">KALIMBA</span>
+                <span class="logo-sub">WATCHES</span>
+            </a>
+
+            <nav class="nav" id="main-nav">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-section="hero">Главная</a></li>
+                    <li><a href="#catalog" class="nav-link" data-section="catalog">Каталог</a></li>
+                    <li><a href="#categories" class="nav-link" data-section="categories">Категории</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">О нас</a></li>
+                    <li><a href="#contacts" class="nav-link" data-section="contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="action-btn" id="search-toggle" aria-label="Поиск">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="action-btn" id="favorites-toggle" aria-label="Избранное">
+                    <i data-lucide="heart"></i>
+                    <span class="badge" id="favorites-badge">0</span>
+                </button>
+                <button class="action-btn" id="cart-toggle" aria-label="Корзина">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="badge" id="cart-badge">0</span>
+                </button>
+                <button class="action-btn" id="profile-toggle" aria-label="Личный кабинет">
+                    <i data-lucide="user"></i>
+                </button>
+                <button class="action-btn mobile-menu-btn" id="menu-toggle" aria-label="Меню">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Dropdown Search Panel -->
+        <div class="search-panel" id="search-panel">
+            <div class="container search-container">
+                <input type="text" id="search-input" placeholder="Поиск премиальных моделей...">
+                <button class="search-close" id="search-close"><i data-lucide="x"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="brand-tag scroll-reveal">EXCLUSIVE COLLECTION</div>
+                    <h1 class="hero-title scroll-reveal">Время определяет величие</h1>
+                    <p class="hero-subtitle scroll-reveal">Премиальные часы для людей, которые ценят качество, стиль и совершенство.</p>
+                    <div class="hero-actions scroll-reveal">
+                        <a href="#catalog" class="btn btn-primary" id="btn-buy-now">Купить сейчас</a>
+                        <a href="#categories" class="btn btn-secondary" id="btn-view-collection">Смотреть коллекцию</a>
+                    </div>
+                </div>
+                <div class="hero-image-container scroll-reveal">
+                    <div class="watch-glow"></div>
+                    <img src="assets/hero.jpg" alt="KALIMBA Premium Watch Hero" class="hero-watch-img" id="hero-watch-img">
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <span>Прокрутите вниз</span>
+                <i data-lucide="chevron-down" class="bounce-icon"></i>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section" id="benefits">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Стандарты Превосходства</h2>
+                    <p class="section-subtitle">Каждая деталь наших часов отражает стремление к совершенству</p>
+                </div>
+                <div class="benefits-grid">
+                    <!-- Card 1 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="truck"></i></div>
+                        <h3 class="benefit-title">Бесплатная доставка</h3>
+                        <p class="benefit-desc">Бережная и застрахованная доставка до вашей двери в любую точку мира абсолютно бесплатно.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="shield-check"></i></div>
+                        <h3 class="benefit-title">Гарантия 2 года</h3>
+                        <p class="benefit-desc">Официальная международная гарантия на все механизмы и элементы корпуса в течение 24 месяцев.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="credit-card"></i></div>
+                        <h3 class="benefit-title">Безопасная оплата</h3>
+                        <p class="benefit-desc">Защищенные транзакции и шифрование данных по протоколу SSL. Доступна оплата при получении.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="gem"></i></div>
+                        <h3 class="benefit-title">Премиальные материалы</h3>
+                        <p class="benefit-desc">Сапфировые стекла высокой прочности, хирургическая сталь 316L, 18-каратное золото и кожа ручной выделки.</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="plane-takeoff"></i></div>
+                        <h3 class="benefit-title">Быстрая экспресс-доставка</h3>
+                        <p class="benefit-desc">Отправка в день заказа. Доставка по всей стране в течение 1-3 рабочих дней нашей курьерской службой.</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="benefit-card glass scroll-reveal">
+                        <div class="benefit-icon"><i data-lucide="headphones"></i></div>
+                        <h3 class="benefit-title">Поддержка 24/7</h3>
+                        <p class="benefit-desc">Персональный консьерж-сервис готов ответить на любые ваши вопросы и помочь с выбором в любое время суток.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section" id="categories">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Категории Шедевров</h2>
+                    <p class="section-subtitle">Выберите стиль, который отражает ваш характер и индивидуальность</p>
+                </div>
+                <div class="categories-grid scroll-reveal">
+                    <button class="category-card active" data-category="all" id="cat-all">
+                        <span class="category-name">Все модели</span>
+                    </button>
+                    <button class="category-card" data-category="luxury" id="cat-luxury">
+                        <span class="category-name">Люксовые</span>
+                    </button>
+                    <button class="category-card" data-category="classic" id="cat-classic">
+                        <span class="category-name">Классические</span>
+                    </button>
+                    <button class="category-card" data-category="sports" id="cat-sports">
+                        <span class="category-name">Спортивные</span>
+                    </button>
+                    <button class="category-card" data-category="smart" id="cat-smart">
+                        <span class="category-name">Смарт-часы</span>
+                    </button>
+                    <button class="category-card highlight" data-category="limited" id="cat-limited">
+                        <span class="category-name">Лимитированная серия</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog / Popular Products Section -->
+        <section class="catalog-section" id="catalog">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Популярные Модели</h2>
+                    <p class="section-subtitle">Бестселлеры, завоевавшие признание ценителей часового искусства по всему миру</p>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be generated dynamically by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="container about-container">
+                <div class="about-content scroll-reveal">
+                    <div class="brand-tag">ИСТОРИЯ ВЕЛИЧИЯ</div>
+                    <h2 class="section-title text-left">KALIMBA WATCHES</h2>
+                    <p class="about-text">
+                        История бренда KALIMBA WATCHES началась с мечты объединить непревзойденную точность швейцарских часовых традиций с дерзким и изысканным дизайном XXI века. Мы создаем не просто приборы для измерения времени, мы создаем символы вашего статуса и наследия.
+                    </p>
+                    <p class="about-text">
+                        Каждая модель собирается вручную опытными мастерами в нашем ателье. Мы используем только материалы наивысшего качества: от титановых сплавов аэрокосмического класса до золота высокой пробы и сапфировых стекол с антибликовым покрытием с обеих сторон.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">15+</span>
+                            <span class="stat-label">Лет опыта</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Ручная сборка</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">25k</span>
+                            <span class="stat-label">Клиентов</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-container scroll-reveal">
+                    <div class="about-image-wrapper">
+                        <img src="assets/chrono_gold.jpg" alt="Kalimba Watch Manufacturing" class="about-img">
+                        <div class="about-floating-card glass">
+                            <i data-lucide="award" class="gold-icon"></i>
+                            <div>
+                                <h4>Сертификат COSC</h4>
+                                <p>Каждый механизм проходит проверку на хронометрическую точность</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contacts-section" id="contacts">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Контакты Бутика</h2>
+                    <p class="section-subtitle">Свяжитесь с нами для индивидуальной консультации или посетите один из наших шоурумов</p>
+                </div>
+
+                <div class="contacts-grid">
+                    <!-- Info Panel -->
+                    <div class="contact-info-panel scroll-reveal">
+                        <h3 class="contact-panel-title">Центральный Бутик</h3>
+                        <p class="contact-panel-desc">Наши консультанты помогут вам подобрать идеальную модель и ответят на все интересующие вопросы.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <h5>Адрес</h5>
+                                    <p>Москва, ул. Тверская, 12, стр. 2, Галерея "Величие"</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="phone"></i>
+                                <div>
+                                    <h5>Телефон</h5>
+                                    <p><a href="tel:+78005553535" id="contact-phone-link">+7 (800) 555-35-35</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <h5>Электронная почта</h5>
+                                    <p><a href="mailto:boutique@kalimbawatches.ru" id="contact-email-link">boutique@kalimbawatches.ru</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="clock"></i>
+                                <div>
+                                    <h5>Часы работы</h5>
+                                    <p>Пн - Вс: с 10:00 до 22:00 без выходных</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <h5>Следите за нами</h5>
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                                <a href="#" class="social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                                <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                                <a href="#" class="social-link" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form & Map Container -->
+                    <div class="contact-form-map scroll-reveal">
+                        <!-- Form Panel -->
+                        <div class="contact-form-panel glass">
+                            <h4>Напишите нам</h4>
+                            <form id="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="form-name">Ваше имя</label>
+                                        <input type="text" id="form-name" required placeholder="Александр">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="form-email">E-mail</label>
+                                        <input type="email" id="form-email" required placeholder="alex@example.com">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-msg">Сообщение</label>
+                                    <textarea id="form-msg" rows="4" required placeholder="Здравствуйте! Я бы хотел получить консультацию по лимитированной серии часов..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block" id="contact-submit-btn">Отправить запрос</button>
+                            </form>
+                        </div>
+                        
+                        <!-- Map Frame -->
+                        <div class="map-container glass">
+                            <!-- Visual Premium Styled Mock Map -->
+                            <div class="mock-map">
+                                <div class="map-grid"></div>
+                                <div class="map-water"></div>
+                                <div class="map-route"></div>
+                                <div class="map-pin-pulse"></div>
+                                <div class="map-pin">
+                                    <i data-lucide="map-pin"></i>
+                                    <div class="map-tooltip">Бутик KALIMBA<br>Тверская, 12</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Detailed Product View overlay -->
+    <div class="product-overlay" id="product-detail-modal">
+        <div class="product-overlay-bg" id="product-detail-close-bg"></div>
+        <div class="product-modal-container glass">
+            <button class="close-modal" id="product-detail-close-btn" aria-label="Закрыть"><i data-lucide="x"></i></button>
+            <div class="product-modal-content" id="product-modal-dynamic-content">
+                <!-- Will be populated dynamically by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-overlay" id="cart-drawer-close-bg"></div>
+        <div class="cart-drawer-content glass">
+            <div class="cart-drawer-header">
+                <h3>Ваша корзина</h3>
+                <button class="close-drawer" id="cart-drawer-close-btn"><i data-lucide="x"></i></button>
+            </div>
+            <div class="cart-drawer-items" id="cart-drawer-items">
+                <!-- Cart items populated by JS -->
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-total-row">
+                    <span>Итого:</span>
+                    <span class="cart-total-price" id="cart-total-price">0 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Favorites Sidebar Drawer -->
+    <div class="cart-drawer" id="favorites-drawer">
+        <div class="cart-drawer-overlay" id="favorites-drawer-close-bg"></div>
+        <div class="cart-drawer-content glass">
+            <div class="cart-drawer-header">
+                <h3>Избранные модели</h3>
+                <button class="close-drawer" id="favorites-drawer-close-btn"><i data-lucide="x"></i></button>
+            </div>
+            <div class="cart-drawer-items" id="favorites-drawer-items">
+                <!-- Favorites items populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="product-overlay" id="profile-modal">
+        <div class="product-overlay-bg" id="profile-close-bg"></div>
+        <div class="profile-modal-container glass">
+            <button class="close-modal" id="profile-close-btn" aria-label="Закрыть"><i data-lucide="x"></i></button>
+            <div class="profile-modal-content">
+                <div class="profile-header">
+                    <div class="profile-avatar"><i data-lucide="user"></i></div>
+                    <h3>Личный Кабинет</h3>
+                    <p class="profile-status">Премиальный член Клуба KALIMBA</p>
+                </div>
+                <div class="profile-tabs">
+                    <div class="profile-info-item">
+                        <span>Имя:</span>
+                        <strong>Александр Константинопольский</strong>
+                    </div>
+                    <div class="profile-info-item">
+                        <span>Email:</span>
+                        <strong>alex.k@luxury-club.ru</strong>
+                    </div>
+                    <div class="profile-info-item">
+                        <span>Скидка постоянного покупателя:</span>
+                        <strong class="gold-text">10% Exclusive</strong>
+                    </div>
+                    <div class="profile-info-item">
+                        <span>История заказов:</span>
+                        <span>Заказов пока нет</span>
+                    </div>
+                </div>
+                <button class="btn btn-secondary btn-block" id="profile-logout-btn">Выйти</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="product-overlay" id="checkout-modal">
+        <div class="product-overlay-bg" id="checkout-close-bg"></div>
+        <div class="checkout-modal-container glass">
+            <button class="close-modal" id="checkout-close-btn" aria-label="Закрыть"><i data-lucide="x"></i></button>
+            <div class="checkout-modal-content">
+                <div class="checkout-header">
+                    <i data-lucide="check-circle" class="success-icon"></i>
+                    <h3>Оформление заказа</h3>
+                    <p>Заполните форму, и наш персональный консьерж свяжется с вами в течение 10 минут для подтверждения.</p>
+                </div>
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="checkout-name">ФИО получателя</label>
+                        <input type="text" id="checkout-name" required placeholder="Константинопольский Александр Сергеевич">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-tel">Номер телефона</label>
+                        <input type="tel" id="checkout-tel" required placeholder="+7 (999) 123-45-67">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-address">Адрес доставки</label>
+                        <input type="text" id="checkout-address" required placeholder="Москва, Ленинский проспект, д. 45, кв. 112">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-comments">Пожелания к заказу</label>
+                        <textarea id="checkout-comments" rows="2" placeholder="Упаковать в праздничную деревянную коробку..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="confirm-order-btn">Подтвердить заказ</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i data-lucide="info" id="toast-icon"></i>
+            <span id="toast-message">Сообщение успешно отправлено.</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col footer-brand-col">
+                <a href="#" class="logo">
+                    <span class="logo-main">KALIMBA</span>
+                    <span class="logo-sub">WATCHES</span>
+                </a>
+                <p class="footer-desc">Премиальные швейцарские часы. Символ вашего успеха, воплощенный в золоте, титане и сапфировом стекле.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Links Column 1 -->
+            <div class="footer-col">
+                <h4 class="footer-title">Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#catalog">Каталог моделей</a></li>
+                    <li><a href="#categories">Категории</a></li>
+                    <li><a href="#about">О бренде</a></li>
+                    <li><a href="#contacts">Наши бутики</a></li>
+                </ul>
+            </div>
+
+            <!-- Links Column 2 -->
+            <div class="footer-col">
+                <h4 class="footer-title">Покупателям</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Доставка и Оплата</a></li>
+                    <li><a href="#">Гарантийное обслуживание</a></li>
+                    <li><a href="#">Возврат и Обмен</a></li>
+                    <li><a href="#">Сервис и ремонт</a></li>
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                </ul>
+            </div>
+
+            <!-- Subscribe Column -->
+            <div class="footer-col footer-sub-col">
+                <h4 class="footer-title">Привилегии Клуба</h4>
+                <p class="footer-sub-desc">Подпишитесь, чтобы первыми получать информацию о новых лимитированных коллекциях и закрытых распродажах.</p>
+                <form id="newsletter-form" class="subscribe-form">
+                    <input type="email" id="newsletter-email" placeholder="Ваш E-mail" required>
+                    <button type="submit" class="btn btn-primary" id="newsletter-submit-btn"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 KALIMBA WATCHES. Все права защищены.</p>
+                <div class="payment-logos">
+                    <span class="payment-logo">Visa</span>
+                    <span class="payment-logo">Mastercard</span>
+                    <span class="payment-logo">Mir</span>
+                    <span class="payment-logo">Apple Pay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JavaScript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
